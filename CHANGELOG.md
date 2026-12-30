@@ -2,6 +2,10 @@
 
 [返回主页](README.md) · [全部发行包](https://github.com/GunDamPie/MiyazakiMeow/releases)
 
+## [2.2.50](https://github.com/GunDamPie/MiyazakiMeow/releases/tag/v2.2.50) · macOS
+
+修复登录时启动状态刷新及重复注册问题，移除错误的安装位置提示。Windows 保持 2.2.47。
+
 ## [2.2.49](https://github.com/GunDamPie/MiyazakiMeow/releases/tag/v2.2.49) · macOS
 
 在线更新遇到临时 TLS 连接错误或中断时，会重新连接并在必要时切换到 HTTP/1.1 下载。保留 HTTPS 证书验证和更新包验签。Windows 保持 2.2.47。
