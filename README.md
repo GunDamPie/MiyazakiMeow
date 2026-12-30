@@ -8,7 +8,7 @@
 
 <br><br>
 
-<a href="https://github.com/GunDamPie/MiyazakiMeow/releases/download/v2.2.48/MiyazakiMeow-Mac-2.2.48.zip"><img src="./mac.svg" width="220" alt="下载 macOS 版"></a>　<a href="https://github.com/GunDamPie/MiyazakiMeow/releases/download/v2.2.47/MiyazakiMeow-Windows-2.2.47.zip"><img src="./windows.svg" width="220" alt="下载 Windows 版"></a>
+<a href="https://github.com/GunDamPie/MiyazakiMeow/releases/download/v2.2.48/MiyazakiMeow-Mac-2.2.48.dmg"><img src="./mac.svg" width="220" alt="下载 macOS 版"></a>　<a href="https://github.com/GunDamPie/MiyazakiMeow/releases/download/v2.2.47/MiyazakiMeow-Windows-2.2.47.zip"><img src="./windows.svg" width="220" alt="下载 Windows 版"></a>
 
 **macOS 2.2.48 · Windows 2.2.47**　·　[最新发行版](https://github.com/GunDamPie/MiyazakiMeow/releases/latest)　·　[更新记录](CHANGELOG.md)　·　[常见问题](FAQ.md)
 
@@ -18,7 +18,7 @@
 
 | 系统 | 下载与启动 | 暂停 / 继续 |
 | --- | --- | --- |
-| [macOS 14 及以上](https://github.com/GunDamPie/MiyazakiMeow/releases/download/v2.2.48/MiyazakiMeow-Mac-2.2.48.zip) · Apple 芯片和 Intel | 解压打开 MiyazakiMeow.app，首次启动会自动复制到个人「应用程序」目录并重新打开。 | Control + Option + P |
+| [macOS 14 及以上](https://github.com/GunDamPie/MiyazakiMeow/releases/download/v2.2.48/MiyazakiMeow-Mac-2.2.48.dmg) · Apple 芯片和 Intel | 打开 DMG，把小喵拖到右侧「应用程序」文件夹，从「应用程序」启动。 | Control + Option + P |
 | [Windows 10 / 11](https://github.com/GunDamPie/MiyazakiMeow/releases/download/v2.2.47/MiyazakiMeow-Windows-2.2.47.zip) · x64 | 完整解压，运行 MiyazakiMeow.exe。请在同一目录保留 Uninstall.exe。 | Ctrl + Alt + P |
 
 Mac 版使用本地签名，未经 Apple 公证。Windows 版未做代码签名。请核对下载来源并留意系统提示。
@@ -33,8 +33,8 @@ Mac 版使用本地签名，未经 Apple 公证。Windows 版未做代码签名�
 
 ## 更新与反馈
 
-Mac 从 2.2.48 起，点击检查更新会自动安装新版并重启。旧版如提示移至可写目录，请退出后下载上方 Mac ZIP。已安装 2.2.45 或更高版本，可进入 **设置 → 通用 → 检查更新**。也可以从[发行页](https://github.com/GunDamPie/MiyazakiMeow/releases/latest)下载对应平台的 `.meow` 文件，选择「本地更新」。更早版本请先退出，再用 ZIP 手动升级。
+Mac 从 2.2.48 起，点击检查更新会自动安装新版并重启。旧版如提示移至可写目录，请退出后使用上方 Mac DMG 拖拽替换。已安装 2.2.45 或更高版本，可进入 **设置 → 通用 → 检查更新**。也可以从[发行页](https://github.com/GunDamPie/MiyazakiMeow/releases/latest)下载对应平台的 `.meow` 文件，选择「本地更新」。更早版本请先退出，再用对应系统的安装包手动升级。
 
 [反馈问题](https://github.com/GunDamPie/MiyazakiMeow/issues)　·　[隐私说明](PRIVACY.md)　·　[使用许可](LICENSE)
 
-本仓库仅提供应用发行包与公开文档。首次安装请选择上方对应系统的 ZIP。
+本仓库仅提供应用发行包与公开文档。首次安装请选 Mac DMG 或 Windows ZIP。
