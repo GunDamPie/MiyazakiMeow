@@ -2,6 +2,10 @@
 
 [返回主页](README.md) · [全部发行包](https://github.com/GunDamPie/MiyazakiMeow/releases)
 
+## [2.2.53](https://github.com/GunDamPie/MiyazakiMeow/releases/tag/v2.2.53) · Windows
+
+针对 Windows 11 开始菜单遮挡羽球和小喵的问题，调整指针显示方式和小喵站位。macOS 保持 2.2.52。
+
 ## [2.2.52](https://github.com/GunDamPie/MiyazakiMeow/releases/tag/v2.2.52) · macOS / Windows
 
 按住鼠标中键时，羽球切换为圆形正视图。松开后恢复当前位置的指针形态，保留原有中键动作绑定。

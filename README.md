@@ -8,9 +8,9 @@
 
 <br><br>
 
-<a href="https://github.com/GunDamPie/MiyazakiMeow/releases/download/v2.2.52/MiyazakiMeow-Mac-2.2.52.dmg"><img src="./mac.svg" width="220" alt="下载 macOS 版"></a>　<a href="https://github.com/GunDamPie/MiyazakiMeow/releases/download/v2.2.52/MiyazakiMeow-Windows-2.2.52.zip"><img src="./windows.svg" width="220" alt="下载 Windows 版"></a>
+<a href="https://github.com/GunDamPie/MiyazakiMeow/releases/download/v2.2.52/MiyazakiMeow-Mac-2.2.52.dmg"><img src="./mac.svg" width="220" alt="下载 macOS 版"></a>　<a href="https://github.com/GunDamPie/MiyazakiMeow/releases/download/v2.2.53/MiyazakiMeow-Windows-2.2.53.zip"><img src="./windows.svg" width="220" alt="下载 Windows 版"></a>
 
-**macOS 2.2.52 · Windows 2.2.52**　·　[最新发行版](https://github.com/GunDamPie/MiyazakiMeow/releases/latest)　·　[更新记录](CHANGELOG.md)　·　[常见问题](FAQ.md)
+**macOS 2.2.52 · Windows 2.2.53**　·　[最新发行版](https://github.com/GunDamPie/MiyazakiMeow/releases/latest)　·　[更新记录](CHANGELOG.md)　·　[常见问题](FAQ.md)
 
 </div>
 
@@ -19,7 +19,7 @@
 | 系统 | 下载与启动 | 暂停 / 继续 |
 | --- | --- | --- |
 | [macOS 14 及以上](https://github.com/GunDamPie/MiyazakiMeow/releases/download/v2.2.52/MiyazakiMeow-Mac-2.2.52.dmg) · Apple 芯片和 Intel | 打开 DMG，把小喵拖到右侧「应用程序」文件夹，从「应用程序」启动。 | Control + Option + P |
-| [Windows 10 / 11](https://github.com/GunDamPie/MiyazakiMeow/releases/download/v2.2.52/MiyazakiMeow-Windows-2.2.52.zip) · x64 | 完整解压，运行 MiyazakiMeow.exe。请在同一目录保留 Uninstall.exe。 | Ctrl + Alt + P |
+| [Windows 10 / 11](https://github.com/GunDamPie/MiyazakiMeow/releases/download/v2.2.53/MiyazakiMeow-Windows-2.2.53.zip) · x64 | 完整解压，运行 MiyazakiMeow.exe。请在同一目录保留 Uninstall.exe。 | Ctrl + Alt + P |
 
 Mac 版使用本地签名，未经 Apple 公证。Windows 版未做代码签名。请核对下载来源并留意系统提示。
 
